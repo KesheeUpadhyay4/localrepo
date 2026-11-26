@@ -163,13 +163,6 @@ I am interested in learning new technologies, building practical projects, and c
 
 ---
 
-## 📬 Connect With Me
-
-- **GitHub:** [https://github.com/KesheeUpadhyay4/localrepo/edit/main/README.md]
-- **Email:** [ukeshee@gmail.com]
-
----
-
 ### ⭐ Thank you for visiting my portfolio!
 
 I believe in learning by building, improving through practice, and turning ideas into real-world applications.
